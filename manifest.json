@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Right Tab Opener",
+  "version": "1.0",
+  "description": "Opens new tabs immediately to the right of the active tab.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
